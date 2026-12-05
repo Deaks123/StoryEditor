@@ -1,0 +1,7 @@
+imageio-ffmpeg
+faster-whisper
+edge-tts
+numpy
+pillow
+opencv-python
+onnxruntime
